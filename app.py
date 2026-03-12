@@ -19,7 +19,7 @@ st.markdown("""
         color: white;
     }
     </style>
-    """, unsafe_allow_stdio=True)
+    """, unsafe_allow_html=True)
 
 # Dosyadan rastgele satır seçen fonksiyon
 def dosya_oku(dosya_adi):
@@ -64,4 +64,5 @@ if st.button("Kehaneti Göster"):
             genel_cevap = dosya_oku("genel.txt")
             st.info(f"🔮 {genel_cevap}")
     else:
+
         st.error("Büyücü boşluğa bakmaz, bir şey yaz!")
